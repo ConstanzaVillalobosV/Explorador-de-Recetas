@@ -1,0 +1,111 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(200, 94, 94);
+}
+
+/*Receta*/
+/* Título */
+.titulo-principal {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+/*Subtitulo*/
+.subtitulo {
+    color: #480505;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Lista de recetas*/
+.lista-recetas {
+    list-style: none; 
+    padding: 0;
+    max-width: 100px;
+    margin: 0 auto; 
+}
+/*botones de recetas*/
+.item-receta {
+    display: block;
+    width: 100px;
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #7a1e1e;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background 0.2s ease;
+}
+
+.item-receta:hover {
+    background: #e9b8b8;
+}
+/*Link que lleva a la receta*/
+.link-receta {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/*Detalles de receta*/
+/* Título receta*/
+.titulo {
+    font-size: 30px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/*Nombre de la receta*/
+.nombre {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/*Título de ingredientes*/
+.ingredientes-titulo {
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #480505;
+}
+
+/*Lista de ingredientes*/
+.lista-ingredientes {
+    list-style: none;
+    padding: 0;
+    max-width: 300px;
+    margin: 0 auto;
+    
+}
+
+/* Ingredientes*/
+.item-ingrediente {
+    padding: 5px;
+    margin-bottom: 5px;
+}
+
+/* Boton para volver*/
+.volver {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 8px 15px;
+    background-color: #7a1e1e;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* Hover del boton */
+.volver:hover {
+    background-color: #a82c2c;
+}
+
+/* Mensaje de no disponibilidad */
+.mensaje-error {
+    font-size: 25px;
+    color: white;
+    font-weight: bold;
+}
